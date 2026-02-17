@@ -1,0 +1,1662 @@
+[
+  {
+    "place": "Islamabad",
+    "alert_type": "Rainfall Alert",
+    "date": "2026-01-27",
+    "detail": "Isolated rainfall is expected in most parts of Punjab"
+  },
+  {
+    "place": "Rawalpindi",
+    "alert_type": "Rainfall Alert",
+    "date": "2026-01-27",
+    "detail": "Isolated rainfall is expected in most parts of Punjab"
+  },
+  {
+    "place": "Jhelum",
+    "alert_type": "Rainfall Alert",
+    "date": "2026-01-27",
+    "detail": "Isolated rainfall is expected in most parts of Punjab"
+  },
+  {
+    "place": "Chakwal",
+    "alert_type": "Rainfall Alert",
+    "date": "2026-01-27",
+    "detail": "Isolated rainfall is expected in most parts of Punjab"
+  },
+  {
+    "place": "Attock",
+    "alert_type": "Rainfall Alert",
+    "date": "2026-01-27",
+    "detail": "Isolated rainfall is expected in most parts of Punjab"
+  },
+  {
+    "place": "Mianwali",
+    "alert_type": "Rainfall Alert",
+    "date": "2026-01-27",
+    "detail": "Isolated rainfall is expected in most parts of Punjab"
+  },
+  {
+    "place": "Gujrat",
+    "alert_type": "Rainfall Alert",
+    "date": "2026-01-27",
+    "detail": "Isolated rainfall is expected in most parts of Punjab"
+  },
+  {
+    "place": "Gujranwala",
+    "alert_type": "Rainfall Alert",
+    "date": "2026-01-27",
+    "detail": "Isolated rainfall is expected in most parts of Punjab"
+  },
+  {
+    "place": "Hafizabad",
+    "alert_type": "Rainfall Alert",
+    "date": "2026-01-27",
+    "detail": "Isolated rainfall is expected in most parts of Punjab"
+  },
+
+  {
+    "place": "Quetta",
+    "alert_type": "Landslide Alert",
+    "date": "2026-01-26",
+    "detail": "Widespread rain, thunderstorms, and heavy snowfall are expected"
+  },
+  {
+    "place": "Ziarat",
+    "alert_type": "Landslide Alert",
+    "date": "2026-01-26",
+    "detail": "Widespread rain, thunderstorms, and heavy snowfall are expected"
+  },
+  {
+    "place": "Chaman",
+    "alert_type": "Landslide Alert",
+    "date": "2026-01-26",
+    "detail": "Widespread rain, thunderstorms, and heavy snowfall are expected"
+  },
+  {
+    "place": "Pishin",
+    "alert_type": "Landslide Alert",
+    "date": "2026-01-26",
+    "detail": "Widespread rain, thunderstorms, and heavy snowfall are expected"
+  },
+  {
+    "place": "Qilla Abdullah",
+    "alert_type": "Landslide Alert",
+    "date": "2026-01-26",
+    "detail": "Widespread rain, thunderstorms, and heavy snowfall are expected"
+  },
+  {
+    "place": "Kalat",
+    "alert_type": "Landslide Alert",
+    "date": "2026-01-26",
+    "detail": "Widespread rain, thunderstorms, and heavy snowfall are expected"
+  },
+
+  {
+    "place": "Dir",
+    "alert_type": "Landslide Alert",
+    "date": "2026-01-26",
+    "detail": "Heavy rain and snowfall from 26 to 27 January is forecast"
+  },
+  {
+    "place": "Swat",
+    "alert_type": "Landslide Alert",
+    "date": "2026-01-26",
+    "detail": "Heavy rain and snowfall from 26 to 27 January is forecast"
+  },
+  {
+    "place": "Kalam",
+    "alert_type": "Landslide Alert",
+    "date": "2026-01-26",
+    "detail": "Heavy rain and snowfall from 26 to 27 January is forecast"
+  },
+  {
+    "place": "Kaghan",
+    "alert_type": "Landslide Alert",
+    "date": "2026-01-26",
+    "detail": "Heavy rain and snowfall from 26 to 27 January is forecast"
+  },
+  {
+    "place": "Chitral",
+    "alert_type": "Landslide Alert",
+    "date": "2026-01-26",
+    "detail": "Heavy rain and snowfall from 26 to 27 January is forecast"
+  },
+  {
+    "place": "Kohistan",
+    "alert_type": "Landslide Alert",
+    "date": "2026-01-26",
+    "detail": "Heavy rain and snowfall from 26 to 27 January is forecast"
+  },
+  {
+    "place": "Shangla",
+    "alert_type": "Landslide Alert",
+    "date": "2026-01-26",
+    "detail": "Heavy rain and snowfall from 26 to 27 January is forecast"
+  },
+  {
+    "place": "Mansehra",
+    "alert_type": "Landslide Alert",
+    "date": "2026-01-26",
+    "detail": "Heavy rain and snowfall from 26 to 27 January is forecast"
+  },
+  {
+    "place": "Abbottabad",
+    "alert_type": "Landslide Alert",
+    "date": "2026-01-26",
+    "detail": "Heavy rain and snowfall from 26 to 27 January is forecast"
+  },
+
+  {
+    "place": "Chitral",
+    "alert_type": "Rainfall Alert",
+    "date": "2026-01-25",
+    "detail": "Isolated rainfall is expected in most parts of KP"
+  },
+  {
+    "place": "Dir",
+    "alert_type": "Rainfall Alert",
+    "date": "2026-01-25",
+    "detail": "Isolated rainfall is expected in most parts of KP"
+  },
+  {
+    "place": "Kohistan",
+    "alert_type": "Rainfall Alert",
+    "date": "2026-01-25",
+    "detail": "Isolated rainfall is expected in most parts of KP"
+  },
+  {
+    "place": "Shangla",
+    "alert_type": "Rainfall Alert",
+    "date": "2026-01-25",
+    "detail": "Isolated rainfall is expected in most parts of KP"
+  },
+  {
+    "place": "Swat",
+    "alert_type": "Rainfall Alert",
+    "date": "2026-01-25",
+    "detail": "Isolated rainfall is expected in most parts of KP"
+  },
+  {
+    "place": "Malakand",
+    "alert_type": "Rainfall Alert",
+    "date": "2026-01-25",
+    "detail": "Isolated rainfall is expected in most parts of KP"
+  },
+
+  {
+    "place": "Kurram",
+    "alert_type": "Rainfall Alert",
+    "alert_date": "2026-01-25",
+    "detail": "Isolated rainfall is expected in most parts of KP"
+  },
+  {
+    "place": "Waziristan",
+    "alert_type": "Rainfall Alert",
+    "alert_date": "2026-01-25",
+    "detail": "Isolated rainfall is expected in most parts of KP"
+  },
+  {
+    "place": "Mansehra",
+    "alert_type": "Rainfall Alert",
+    "alert_date": "2026-01-25",
+    "detail": "Isolated rainfall is expected in most parts of KP"
+  },
+  {
+    "place": "Mohmand",
+    "alert_type": "Rainfall Alert",
+    "alert_date": "2026-01-25",
+    "detail": "Isolated rainfall is expected in most parts of KP"
+  },
+  {
+    "place": "Gilgit",
+    "alert_type": "Snowfall Alert",
+    "alert_date": "2026-01-25",
+    "detail": "Isolated snowfall/rainfall/thunderstorms are expected in GB and AJ&K"
+  },
+  {
+    "place": "Astore",
+    "alert_type": "Snowfall Alert",
+    "alert_date": "2026-01-25",
+    "detail": "Isolated snowfall/rainfall/thunderstorms are expected in GB and AJ&K"
+  },
+  {
+    "place": "Diamir",
+    "alert_type": "Snowfall Alert",
+    "alert_date": "2026-01-25",
+    "detail": "Isolated snowfall/rainfall/thunderstorms are expected in GB and AJ&K"
+  },
+  {
+    "place": "Skardu",
+    "alert_type": "Snowfall Alert",
+    "alert_date": "2026-01-25",
+    "detail": "Isolated snowfall/rainfall/thunderstorms are expected in GB and AJ&K"
+  },
+  {
+    "place": "Hunza",
+    "alert_type": "Snowfall Alert",
+    "alert_date": "2026-01-25",
+    "detail": "Isolated snowfall/rainfall/thunderstorms are expected in GB and AJ&K"
+  },
+  {
+    "place": "Ghizer",
+    "alert_type": "Snowfall Alert",
+    "alert_date": "2026-01-25",
+    "detail": "Isolated snowfall/rainfall/thunderstorms are expected in GB and AJ&K"
+  },
+  {
+    "place": "Shigar",
+    "alert_type": "Snowfall Alert",
+    "alert_date": "2026-01-25",
+    "detail": "Isolated snowfall/rainfall/thunderstorms are expected in GB and AJ&K"
+  },
+  {
+    "place": "Bagh",
+    "alert_type": "Snowfall Alert",
+    "alert_date": "2026-01-25",
+    "detail": "Isolated snowfall/rainfall/thunderstorms are expected in GB and AJ&K"
+  },
+  {
+    "place": "Muzaffarabad",
+    "alert_type": "Snowfall Alert",
+    "alert_date": "2026-01-25",
+    "detail": "Isolated snowfall/rainfall/thunderstorms are expected in GB and AJ&K"
+  },
+  {
+    "place": "Southwestern Balochistan",
+    "alert_type": "Rainfall Alert",
+    "alert_date": "2026-01-25",
+    "detail": "A western disturbance is likely to approach during Sunday evening/night"
+  },
+  {
+    "place": "Karachi",
+    "alert_type": "Rainfall Alert",
+    "alert_date": "2026-01-25",
+    "detail": "Isolated rainfall/thunderstorm is expected in most parts of Sindh"
+  },
+  {
+    "place": "Hyderabad",
+    "alert_type": "Rainfall Alert",
+    "alert_date": "2026-01-25",
+    "detail": "Isolated rainfall/thunderstorm is expected in most parts of Sindh"
+  },
+  {
+    "place": "Sukkur",
+    "alert_type": "Rainfall Alert",
+    "alert_date": "2026-01-25",
+    "detail": "Isolated rainfall/thunderstorm is expected in most parts of Sindh"
+  },
+  {
+    "place": "Larkana",
+    "alert_type": "Rainfall Alert",
+    "alert_date": "2026-01-25",
+    "detail": "Isolated rainfall/thunderstorm is expected in most parts of Sindh"
+  },
+  {
+    "place": "Shaheed Benazirabad",
+    "alert_type": "Rainfall Alert",
+    "alert_date": "2026-01-25",
+    "detail": "Isolated rainfall/thunderstorm is expected in most parts of Sindh"
+  },
+  {
+    "place": "Mirpurkhas",
+    "alert_type": "Rainfall Alert",
+    "alert_date": "2026-01-25",
+    "detail": "Isolated rainfall/thunderstorm is expected in most parts of Sindh"
+  },
+  {
+    "place": "Lahore",
+    "alert_type": "Rainfall/Cold Alert",
+    "alert_date": "2026-01-25",
+    "detail": "Rain/thunderstorm expected followed by cold and dry weather"
+  },
+  {
+    "place": "Faisalabad",
+    "alert_type": "Rainfall/Cold Alert",
+    "alert_date": "2026-01-25",
+    "detail": "Rain/thunderstorm expected followed by cold and dry weather"
+  },
+  {
+    "place": "Sargodha",
+    "alert_type": "Rainfall/Cold Alert",
+    "alert_date": "2026-01-25",
+    "detail": "Rain/thunderstorm expected followed by cold and dry weather"
+  },
+  {
+    "place": "Multan",
+    "alert_type": "Rainfall/Cold Alert",
+    "alert_date": "2026-01-25",
+    "detail": "Rain/thunderstorm expected followed by cold and dry weather"
+  },
+  {
+    "place": "Gujranwala",
+    "alert_type": "Rainfall/Cold Alert",
+    "alert_date": "2026-01-25",
+    "detail": "Rain/thunderstorm expected followed by cold and dry weather"
+  },
+  {
+    "place": "Sahiwal",
+    "alert_type": "Rainfall/Cold Alert",
+    "alert_date": "2026-01-25",
+    "detail": "Rain/thunderstorm expected followed by cold and dry weather"
+  },
+  {
+    "place": "Gilgit",
+    "alert_type": "Landslide Alert",
+    "alert_date": "2026-01-25",
+    "detail": "Possibility of landslides and avalanches in hilly areas"
+  },
+  {
+    "place": "Skardu",
+    "alert_type": "Landslide Alert",
+    "alert_date": "2026-01-25",
+    "detail": "Possibility of landslides and avalanches in hilly areas"
+  },
+  {
+    "place": "Hunza",
+    "alert_type": "Landslide Alert",
+    "alert_date": "2026-01-25",
+    "detail": "Possibility of landslides and avalanches in hilly areas"
+  },
+  {
+    "place": "Astore",
+    "alert_type": "Landslide Alert",
+    "alert_date": "2026-01-25",
+    "detail": "Possibility of landslides and avalanches in hilly areas"
+  },
+  {
+    "place": "Neelum Valley",
+    "alert_type": "Landslide Alert",
+    "alert_date": "2026-01-25",
+    "detail": "Possibility of landslides and avalanches in hilly areas"
+  },
+  {
+    "place": "Bagh",
+    "alert_type": "Landslide Alert",
+    "alert_date": "2026-01-25",
+    "detail": "Possibility of landslides and avalanches in hilly areas"
+  },
+  {
+    "place": "Poonch",
+    "alert_type": "Landslide Alert",
+    "alert_date": "2026-01-25",
+    "detail": "Possibility of landslides and avalanches in hilly areas"
+  },
+
+  {
+    "place": "Islamabad",
+    "alert_type": "Rainfall Alert",
+    "alert_date": "2026-01-23",
+    "detail": "Widespread rainfall is expected in most parts of Punjab"
+  },
+  {
+    "place": "Rawalpindi",
+    "alert_type": "Rainfall Alert",
+    "alert_date": "2026-01-23",
+    "detail": "Widespread rainfall is expected in most parts of Punjab"
+  },
+  {
+    "place": "Jhelum",
+    "alert_type": "Rainfall Alert",
+    "alert_date": "2026-01-23",
+    "detail": "Widespread rainfall is expected in most parts of Punjab"
+  },
+  {
+    "place": "Chakwal",
+    "alert_type": "Rainfall Alert",
+    "alert_date": "2026-01-23",
+    "detail": "Widespread rainfall is expected in most parts of Punjab"
+  },
+  {
+    "place": "Attock",
+    "alert_type": "Rainfall Alert",
+    "alert_date": "2026-01-23",
+    "detail": "Widespread rainfall is expected in most parts of Punjab"
+  },
+  {
+    "place": "Mianwali",
+    "alert_type": "Rainfall Alert",
+    "alert_date": "2026-01-23",
+    "detail": "Widespread rainfall is expected in most parts of Punjab"
+  },
+  {
+    "place": "Gujrat",
+    "alert_type": "Rainfall Alert",
+    "alert_date": "2026-01-23",
+    "detail": "Widespread rainfall is expected in most parts of Punjab"
+  },
+  {
+    "place": "Gujranwala",
+    "alert_type": "Rainfall Alert",
+    "alert_date": "2026-01-23",
+    "detail": "Widespread rainfall is expected in most parts of Punjab"
+  },
+  {
+    "place": "Hafizabad",
+    "alert_type": "Rainfall Alert",
+    "alert_date": "2026-01-23",
+    "detail": "Widespread rainfall is expected in most parts of Punjab"
+  },
+  {
+    "place": "All Provinces",
+    "alert_type": "Cold Wave",
+    "alert_date": "2026-01-22",
+    "detail": "A strong cold wave is expected throughout Pakistan from 24–28 January 2026"
+  },
+  {
+    "place": "Islamabad",
+    "alert_type": "Rainfall Alert",
+    "alert_date": "2026-01-22",
+    "detail": "Widespread rainfall is expected in most parts of Punjab"
+  },
+  {
+    "place": "Rawalpindi",
+    "alert_type": "Rainfall Alert",
+    "alert_date": "2026-01-22",
+    "detail": "Widespread rainfall is expected in most parts of Punjab"
+  },
+  {
+    "place": "Jhelum",
+    "alert_type": "Rainfall Alert",
+    "alert_date": "2026-01-22",
+    "detail": "Widespread rainfall is expected in most parts of Punjab"
+  },
+  {
+    "place": "Chakwal",
+    "alert_type": "Rainfall Alert",
+    "alert_date": "2026-01-22",
+    "detail": "Widespread rainfall is expected in most parts of Punjab"
+  },
+  {
+    "place": "Attock",
+    "alert_type": "Rainfall Alert",
+    "alert_date": "2026-01-22",
+    "detail": "Widespread rainfall is expected in most parts of Punjab"
+  },
+  {
+    "place": "Mianwali",
+    "alert_type": "Rainfall Alert",
+    "alert_date": "2026-01-22",
+    "detail": "Widespread rainfall is expected in most parts of Punjab"
+  },
+  {
+    "place": "Gujrat",
+    "alert_type": "Rainfall Alert",
+    "alert_date": "2026-01-22",
+    "detail": "Widespread rainfall is expected in most parts of Punjab"
+  },
+  {
+    "place": "Gujranwala",
+    "alert_type": "Rainfall Alert",
+    "alert_date": "2026-01-22",
+    "detail": "Widespread rainfall is expected in most parts of Punjab"
+  },
+  {
+    "place": "Hafizabad",
+    "alert_type": "Rainfall Alert",
+    "alert_date": "2026-01-22",
+    "detail": "Widespread rainfall is expected in most parts of Punjab"
+  },
+  {
+    "place": "Northern Pakistan",
+    "alert_type": "Snowfall/Rainfall/Thunderstorm",
+    "alert_date": "2026-01-21",
+    "detail": "A westerly weather system is likely to affect northern Pakistan resulting in heavy snowfall"
+  },
+  {
+    "place": "Northern Pakistan",
+    "alert_type": "Snowfall/Rainfall/Thunderstorm",
+    "alert_date": "2026-01-21",
+    "detail": "A westerly weather system is likely to affect northern Pakistan resulting in intermittent rain"
+  },
+  {
+    "place": "Northern Pakistan",
+    "alert_type": "Snowfall/Rainfall/Thunderstorm",
+    "alert_date": "2026-01-21",
+    "detail": "A westerly weather system is likely to affect northern Pakistan resulting in isolated thunderstorms"
+  },
+  {
+    "place": "Quetta",
+    "alert_type": "Snowfall/Rainfall Alert",
+    "alert_date": "2026-01-21",
+    "detail": "Snowfall/Rainfall is expected in higher elevated areas of Balochistan"
+  },
+  {
+    "place": "Zhob",
+    "alert_type": "Snowfall/Rainfall Alert",
+    "alert_date": "2026-01-21",
+    "detail": "Snowfall/Rainfall is expected in higher elevated areas of Balochistan"
+  },
+  {
+    "place": "Ziarat",
+    "alert_type": "Snowfall/Rainfall Alert",
+    "alert_date": "2026-01-21",
+    "detail": "Snowfall/Rainfall is expected in higher elevated areas of Balochistan"
+  },
+  {
+    "place": "Qilla Abdullah",
+    "alert_type": "Snowfall/Rainfall Alert",
+    "alert_date": "2026-01-21",
+    "detail": "Snowfall/Rainfall is expected in higher elevated areas of Balochistan"
+  },
+  {
+    "place": "Qilla Saifullah",
+    "alert_type": "Snowfall/Rainfall Alert",
+    "alert_date": "2026-01-21",
+    "detail": "Snowfall/Rainfall is expected in higher elevated areas of Balochistan"
+  },
+  {
+  "place": "Pishin",
+  "alert_type": "Snowfall/Rainfall Alert",
+  "alert_date": "2026-01-21",
+  "detail": "Snowfall/Rainfall is expected in higher elevated areas of Balochistan"
+},
+{
+  "place": "Qalat",
+  "alert_type": "Snowfall/Rainfall Alert",
+  "alert_date": "2026-01-21",
+  "detail": "Snowfall/Rainfall is expected in higher elevated areas of Balochistan"
+},
+{
+  "place": "Chaman",
+  "alert_type": "Snowfall/Rainfall Alert",
+  "alert_date": "2026-01-21",
+  "detail": "Snowfall/Rainfall is expected in higher elevated areas of Balochistan"
+},
+{
+  "place": "Islamabad",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-21",
+  "detail": "Widespread rainfall is expected in most parts of Punjab"
+},
+{
+  "place": "Rawalpindi",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-21",
+  "detail": "Widespread rainfall is expected in most parts of Punjab"
+},
+{
+  "place": "Jhelum",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-21",
+  "detail": "Widespread rainfall is expected in most parts of Punjab"
+},
+{
+  "place": "Chakwal",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-21",
+  "detail": "Widespread rainfall is expected in most parts of Punjab"
+},
+{
+  "place": "Attock",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-21",
+  "detail": "Widespread rainfall is expected in most parts of Punjab"
+},
+{
+  "place": "Mianwali",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-21",
+  "detail": "Widespread rainfall is expected in most parts of Punjab"
+},
+{
+  "place": "Gujrat",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-21",
+  "detail": "Widespread rainfall is expected in most parts of Punjab"
+},
+{
+  "place": "Gujranwala",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-21",
+  "detail": "Widespread rainfall is expected in most parts of Punjab"
+},
+{
+  "place": "Hafizabad",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-21",
+  "detail": "Widespread rainfall is expected in most parts of Punjab"
+},
+{
+  "place": "Chitral",
+  "alert_type": "Snowfall/Rainfall Alert",
+  "alert_date": "2026-01-21",
+  "detail": "Snowfall/Rainfall is expected in most parts of KP"
+},
+{
+  "place": "Dir",
+  "alert_type": "Snowfall/Rainfall Alert",
+  "alert_date": "2026-01-21",
+  "detail": "Snowfall/Rainfall is expected in most parts of KP"
+},
+{
+  "place": "Kohistan",
+  "alert_type": "Snowfall/Rainfall Alert",
+  "alert_date": "2026-01-21",
+  "detail": "Snowfall/Rainfall is expected in most parts of KP"
+},
+{
+  "place": "Shangla",
+  "alert_type": "Snowfall/Rainfall Alert",
+  "alert_date": "2026-01-21",
+  "detail": "Snowfall/Rainfall is expected in most parts of KP"
+},
+{
+  "place": "Swat",
+  "alert_type": "Snowfall/Rainfall Alert",
+  "alert_date": "2026-01-21",
+  "detail": "Snowfall/Rainfall is expected in most parts of KP"
+},
+{
+  "place": "Malakand",
+  "alert_type": "Snowfall/Rainfall Alert",
+  "alert_date": "2026-01-21",
+  "detail": "Snowfall/Rainfall is expected in most parts of KP"
+},
+{
+  "place": "Kurram",
+  "alert_type": "Snowfall/Rainfall Alert",
+  "alert_date": "2026-01-21",
+  "detail": "Snowfall/Rainfall is expected in most parts of KP"
+},
+{
+  "place": "Waziristan",
+  "alert_type": "Snowfall/Rainfall Alert",
+  "alert_date": "2026-01-21",
+  "detail": "Snowfall/Rainfall is expected in most parts of KP"
+},
+{
+  "place": "Mansehra",
+  "alert_type": "Snowfall/Rainfall Alert",
+  "alert_date": "2026-01-21",
+  "detail": "Snowfall/Rainfall is expected in most parts of KP"
+},
+{
+  "place": "Mohmand",
+  "alert_type": "Snowfall/Rainfall Alert",
+  "alert_date": "2026-01-21",
+  "detail": "Snowfall/Rainfall is expected in most parts of KP"
+},
+{
+  "place": "Karachi",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-21",
+  "detail": "Isolated rainfall is expected in different parts of Sindh"
+},
+{
+  "place": "Hyderabad",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-21",
+  "detail": "Isolated rainfall is expected in different parts of Sindh"
+},
+{
+  "place": "Sukkur",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-21",
+  "detail": "Isolated rainfall is expected in different parts of Sindh"
+},
+{
+  "place": "Larkana",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-21",
+  "detail": "Isolated rainfall is expected in different parts of Sindh"
+},
+{
+  "place": "Mirpurkhas",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-21",
+  "detail": "Isolated rainfall is expected in different parts of Sindh"
+},
+{
+  "place": "Shaheed Benazirabad",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-21",
+  "detail": "Isolated rainfall is expected in different parts of Sindh"
+},
+{
+  "place": "Northern Regions",
+  "alert_type": "Flash Flood Alert",
+  "alert_date": "2026-01-21",
+  "detail": "Medium level flash flood alert issued due to heavy snowfall and rainfall"
+},
+{
+  "place": "Western Regions",
+  "alert_type": "Flash Flood Alert",
+  "alert_date": "2026-01-21",
+  "detail": "Medium level flash flood alert issued due to heavy snowfall and rainfall"
+},
+{
+  "place": "Southwestern Balochistan",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-20",
+  "detail": "A western disturbance is likely to approach during Sunday evening/night"
+},
+{
+  "place": "Quetta",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-20",
+  "detail": "Western disturbance expected to extend across most parts including Quetta"
+},
+{
+  "place": "Zhob",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-20",
+  "detail": "Western disturbance expected to extend across most parts including Zhob"
+},
+{
+  "place": "Ziarat",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-20",
+  "detail": "Western disturbance expected to extend across most parts including Ziarat"
+},
+{
+  "place": "Kalat",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-20",
+  "detail": "Western disturbance expected to extend across most parts including Kalat"
+},
+{
+  "place": "Chaman",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-20",
+  "detail": "Western disturbance expected to extend across most parts including Chaman"
+},
+{
+  "place": "Pishin",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-20",
+  "detail": "Western disturbance expected to extend across most parts including Pishin"
+},
+{
+  "place": "Qilla Abdullah",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-20",
+  "detail": "Western disturbance expected to extend across most parts including Qilla Abdullah"
+},
+{
+  "place": "Qilla Saifullah",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-20",
+  "detail": "Western disturbance expected to extend across most parts including Qilla Saifullah"
+},
+{
+  "place": "Nushki",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-20",
+  "detail": "Western disturbance expected to extend across most parts including Nushki"
+},
+{
+  "place": "Kharan",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-20",
+  "detail": "Western disturbance expected to extend across most parts including Kharan"
+},
+{
+  "place": "Barkhan",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-20",
+  "detail": "Western disturbance expected to extend across most parts including Barkhan"
+},
+{
+  "place": "Sibi",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-20",
+  "detail": "Western disturbance expected to extend across most parts including Sibi"
+},
+{
+  "place": "Loralai",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-20",
+  "detail": "Western disturbance expected to extend across most parts including Loralai"
+},
+{
+  "place": "Musakhel",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-20",
+  "detail": "Western disturbance expected to extend across most parts including Musakhel"
+},
+{
+  "place": "Turbat",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-20",
+  "detail": "Western disturbance expected to extend across most parts including Turbat"
+},
+{
+  "place": "Gwadar",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-20",
+  "detail": "Western disturbance expected to extend across most parts including Gwadar"
+},
+{
+  "place": "Lasbela",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-20",
+  "detail": "Western disturbance expected to extend across most parts including Lasbela"
+},
+  {
+    "place": "Kech",
+    "alert_type": "Rainfall Alert",
+    "alert_date": "2026-01-20",
+    "detail": "Western disturbance expected to extend across most parts including Kech"
+  },
+  {
+    "place": "Awaran",
+    "alert_type": "Rainfall Alert",
+    "alert_date": "2026-01-20",
+    "detail": "Western disturbance expected to extend across most parts including Awaran"
+  },
+  {
+    "place": "Chagai",
+    "alert_type": "Rainfall Alert",
+    "alert_date": "2026-01-20",
+    "detail": "Western disturbance expected to extend across most parts including Chagai"
+  },
+  {
+    "place": "Panjgur",
+    "alert_type": "Rainfall Alert",
+    "alert_date": "2026-01-20",
+    "detail": "Western disturbance expected to extend across most parts including Panjgur"
+  },
+  {
+    "place": "Khuzdar",
+    "alert_type": "Rainfall Alert",
+    "alert_date": "2026-01-20",
+    "detail": "Western disturbance expected to extend across most parts including Khuzdar"
+  },
+  {
+    "place": "Quetta",
+    "alert_type": "Landslide Alert",
+    "alert_date": "2026-01-20",
+    "detail": "Very high landslide-prone zone; precipitation may trigger slope failures"
+  },
+  {
+    "place": "Ziarat",
+    "alert_type": "Landslide Alert",
+    "alert_date": "2026-01-20",
+    "detail": "Very high landslide-prone zone; precipitation may trigger slope failures"
+  },
+  {
+    "place": "Harnai",
+    "alert_type": "Landslide Alert",
+    "alert_date": "2026-01-20",
+    "detail": "Very high landslide-prone zone; precipitation may trigger slope failures"
+  },
+  {
+    "place": "Sibi",
+    "alert_type": "Landslide Alert",
+    "alert_date": "2026-01-20",
+    "detail": "Very high landslide-prone zone; precipitation may trigger slope failures"
+  },
+  {
+    "place": "Mach",
+    "alert_type": "Landslide Alert",
+    "alert_date": "2026-01-20",
+    "detail": "Very high landslide-prone zone; precipitation may trigger slope failures"
+  },
+  {
+    "place": "Mastung",
+    "alert_type": "Landslide Alert",
+    "alert_date": "2026-01-20",
+    "detail": "Very high landslide-prone zone; precipitation may trigger slope failures"
+  },
+  {
+    "place": "Kalat",
+    "alert_type": "Landslide Alert",
+    "alert_date": "2026-01-20",
+    "detail": "Very high landslide-prone zone; precipitation may trigger slope failures"
+  },
+  {
+    "place": "Muslim Bagh",
+    "alert_type": "Landslide Alert",
+    "alert_date": "2026-01-20",
+    "detail": "Very high landslide-prone zone; precipitation may trigger slope failures"
+  },
+  {
+    "place": "Pishin",
+    "alert_type": "Landslide Alert",
+    "alert_date": "2026-01-20",
+    "detail": "Very high landslide-prone zone; precipitation may trigger slope failures"
+  },
+  {
+    "place": "Killa Saifullah",
+    "alert_type": "Landslide Alert",
+    "alert_date": "2026-01-20",
+    "detail": "Very high landslide-prone zone; precipitation may trigger slope failures"
+  },
+  {
+    "place": "Dir",
+    "alert_type": "Snowfall & Avalanche Alert",
+    "alert_date": "2026-01-19",
+    "detail": "Heavy rain and snowfall expected today and tomorrow; high vulnerability to landslides and snow-slides"
+  },
+  {
+    "place": "Swat",
+    "alert_type": "Snowfall & Avalanche Alert",
+    "alert_date": "2026-01-19",
+    "detail": "Heavy rain and snowfall expected today and tomorrow; high vulnerability to landslides and snow-slides"
+  },
+  {
+    "place": "Kalam",
+    "alert_type": "Snowfall & Avalanche Alert",
+    "alert_date": "2026-01-19",
+    "detail": "Heavy rain and snowfall expected today and tomorrow; high vulnerability to landslides and snow-slides"
+  },
+  {
+    "place": "Kaghan",
+    "alert_type": "Snowfall & Avalanche Alert",
+    "alert_date": "2026-01-19",
+    "detail": "Heavy rain and snowfall expected today and tomorrow; high vulnerability to landslides and snow-slides"
+  },
+  {
+    "place": "Chitral",
+    "alert_type": "Snowfall & Avalanche Alert",
+    "alert_date": "2026-01-19",
+    "detail": "Heavy rain and snowfall expected today and tomorrow; high vulnerability to landslides and snow-slides"
+  },
+  {
+    "place": "Kohistan",
+    "alert_type": "Snowfall & Avalanche Alert",
+    "alert_date": "2026-01-19",
+    "detail": "Heavy rain and snowfall expected today and tomorrow; high vulnerability to landslides and snow-slides"
+  },
+  {
+    "place": "Shangla",
+    "alert_type": "Snowfall & Avalanche Alert",
+    "alert_date": "2026-01-19",
+    "detail": "Heavy rain and snowfall expected today and tomorrow; high vulnerability to landslides and snow-slides"
+  },
+  {
+    "place": "Mansehra",
+    "alert_type": "Snowfall & Avalanche Alert",
+    "alert_date": "2026-01-19",
+    "detail": "Heavy rain and snowfall expected today and tomorrow; high vulnerability to landslides and snow-slides"
+  },
+  {
+    "place": "Abbottabad",
+    "alert_type": "Snowfall & Avalanche Alert",
+    "alert_date": "2026-01-19",
+    "detail": "Heavy rain and snowfall expected today and tomorrow; high vulnerability to landslides and snow-slides"
+  },
+  {
+    "place": "Galiyat",
+    "alert_type": "Snowfall & Avalanche Alert",
+    "alert_date": "2026-01-19",
+    "detail": "Heavy rain and snowfall expected today and tomorrow; high vulnerability to landslides and snow-slides"
+  },
+  {
+    "place": "Astore",
+    "alert_type": "Snowfall & Avalanche Alert",
+    "alert_date": "2026-01-19",
+    "detail": "Heavy rain and snowfall expected today and tomorrow; high vulnerability to landslides and snow-slides"
+  },
+  {
+    "place": "Skardu",
+    "alert_type": "Snowfall & Avalanche Alert",
+    "alert_date": "2026-01-19",
+    "detail": "Heavy rain and snowfall expected today and tomorrow; high vulnerability to landslides and snow-slides"
+  },
+  {
+    "place": "Gilgit",
+    "alert_type": "Snowfall & Avalanche Alert",
+    "alert_date": "2026-01-19",
+    "detail": "Heavy rain and snowfall expected today and tomorrow; high vulnerability to landslides and snow-slides"
+  },
+  {
+    "place": "Hunza",
+    "alert_type": "Snowfall & Avalanche Alert",
+    "alert_date": "2026-01-19",
+    "detail": "Heavy rain and snowfall expected today and tomorrow; high vulnerability to landslides and snow-slides"
+  },
+  {
+    "place": "Karakoram Highway (KKH)",
+    "alert_type": "Landslide Alert",
+    "alert_date": "2026-01-19",
+    "detail": "Landslides triggered by a 5.8-magnitude earthquake have blocked the highway"
+  },
+  {
+    "place": "Hunza Valley",
+    "alert_type": "Landslide Alert",
+    "alert_date": "2026-01-19",
+    "detail": "Tremors caused damage across the valley and triggered landslides"
+  },
+  {
+    "place": "Gojal",
+    "alert_type": "Landslide Alert",
+    "alert_date": "2026-01-19",
+    "detail": "Magnitude 5.8 earthquake caused significant damage to property and livestock sheds"
+  },
+  {
+    "place": "Chitral",
+    "alert_type": "Rainfall Alert",
+    "alert_date": "2026-01-21",
+    "detail": "Widespread rain and heavy snowfall over hills"
+  },
+{
+  "place": "Dir",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-21",
+  "detail": "Widespread rain and heavy snowfall over hills"
+},
+{
+  "place": "Swat",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-21",
+  "detail": "Widespread rain and heavy snowfall over hills"
+},
+{
+  "place": "Malakand",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-21",
+  "detail": "Widespread rain and heavy snowfall over hills"
+},
+{
+  "place": "Kohistan",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-21",
+  "detail": "Widespread rain and heavy snowfall over hills"
+},
+{
+  "place": "Shangla",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-21",
+  "detail": "Widespread rain and heavy snowfall over hills"
+},
+{
+  "place": "Mansehra",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-21",
+  "detail": "Widespread rain and heavy snowfall over hills"
+},
+{
+  "place": "Abbottabad",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-21",
+  "detail": "Widespread rain and heavy snowfall over hills"
+},
+{
+  "place": "Gilgit",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-21",
+  "detail": "Widespread rainfall and snowfall"
+},
+{
+  "place": "Skardu",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-21",
+  "detail": "Widespread rainfall and snowfall"
+},
+{
+  "place": "Hunza",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-21",
+  "detail": "Widespread rainfall and snowfall"
+},
+{
+  "place": "Astore",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-21",
+  "detail": "Widespread rainfall and snowfall"
+},
+{
+  "place": "Diamer",
+  "alert_type": "Rainfall Alert",
+  "alert_date": "2026-01-21",
+  "detail": "Widespread rainfall and snowfall"
+},
+{
+  "place": "Upper KP",
+  "alert_type": "Landslide Alert",
+  "alert_date": "2026-01-21",
+  "detail": "High risk of landslides in hilly districts"
+},
+{
+  "place": "Gilgit-Baltistan",
+  "alert_type": "Landslide Alert",
+  "alert_date": "2026-01-21",
+  "detail": "High risk of landslides and avalanches in mountainous regions"
+},
+{
+  "place": "Azad Jammu & Kashmir",
+  "alert_type": "Landslide Alert",
+  "alert_date": "2026-01-21",
+  "detail": "High risk of landslides in hilly and mountainous areas"
+},
+{
+  "place": "Murree & Galiyat",
+  "alert_type": "Weather Update",
+  "alert_date": "2026-01-16",
+  "detail": "Rain and snowfall expected; tourists advised to be cautious"
+},
+{
+  "place": "Naran & Kaghan",
+  "alert_type": "Weather Update",
+  "alert_date": "2026-01-16",
+  "detail": "Rain and snowfall likely; plan travel carefully"
+},
+{
+  "place": "Swat & Dir",
+  "alert_type": "Weather Update",
+  "alert_date": "2026-01-16",
+  "detail": "Rain and snowfall likely; monitor local advisories"
+},
+{
+  "place": "Gilgit-Baltistan",
+  "alert_type": "Weather Update",
+  "alert_date": "2026-01-16",
+  "detail": "Rain and snow expected in Astore, Hunza, and Skardu"
+},
+{
+  "place": "Azad Kashmir",
+  "alert_type": "Weather Update",
+  "alert_date": "2026-01-16",
+  "detail": "Rain and snowfall expected in Neelum Valley and Muzaffarabad"
+},
+{
+  "place": "Islamabad",
+  "alert_type": "Frost Alert",
+  "alert_date": "2026-01-16",
+  "detail": "Frost expected during morning hours; severe cold at night"
+},
+{
+  "place": "KP Plains",
+  "alert_type": "Frost Alert",
+  "alert_date": "2026-01-16",
+  "detail": "Frost likely in plain areas of Khyber Pakhtunkhwa during morning hours"
+},
+{
+  "place": "Lahore",
+  "alert_type": "Frost Alert",
+  "alert_date": "2026-01-16",
+  "detail": "Frost likely during morning hours; dense fog may persist"
+},
+{
+  "place": "Sargodha",
+  "alert_type": "Frost Alert",
+  "alert_date": "2026-01-16",
+  "detail": "Frost likely during morning hours; severe cold conditions"
+},
+{
+  "place": "Gujranwala",
+  "alert_type": "Frost Alert",
+  "alert_date": "2026-01-16",
+  "detail": "Frost likely during morning hours"
+},
+{
+  "place": "Faisalabad",
+  "alert_type": "Frost Alert",
+  "alert_date": "2026-01-16",
+  "detail": "Frost likely during morning hours"
+},
+{
+  "place": "Chitral",
+  "alert_type": "Snowfall/Rainfall Alert",
+  "alert_date": "2026-01-16",
+  "detail": "Rain-wind/thunderstorm with snowfall"
+},
+{
+  "place": "Dir",
+  "alert_type": "Snowfall/Rainfall Alert",
+  "alert_date": "2026-01-16",
+  "detail": "Rain-wind/thunderstorm with snowfall"
+},
+{
+  "place": "Swat",
+  "alert_type": "Snowfall/Rainfall Alert",
+  "alert_date": "2026-01-16",
+  "detail": "Rain-wind/thunderstorm with snowfall"
+},
+{
+  "place": "Shangla",
+  "alert_type": "Snowfall/Rainfall Alert",
+  "alert_date": "2026-01-16",
+  "detail": "Rain-wind/thunderstorm with snowfall"
+},
+{
+  "place": "Kohistan",
+  "alert_type": "Snowfall/Rainfall Alert",
+  "alert_date": "2026-01-16",
+  "detail": "Rain-wind/thunderstorm with snowfall"
+},
+{
+  "place": "Abbottabad",
+  "alert_type": "Snowfall/Rainfall Alert",
+  "alert_date": "2026-01-16",
+  "detail": "Rain-wind/thunderstorm with snowfall"
+},
+
+
+{
+  "place": "Gilgit",
+  "alert_type": "Snowfall/Rainfall Alert",
+  "alert_date": "2026-01-16",
+  "detail": "Rain-wind/thunderstorm with snowfall"
+},
+{
+  "place": "Skardu",
+  "alert_type": "Snowfall/Rainfall Alert",
+  "alert_date": "2026-01-16",
+  "detail": "Rain-wind/thunderstorm with snowfall"
+},
+{
+  "place": "Hunza",
+  "alert_type": "Snowfall/Rainfall Alert",
+  "alert_date": "2026-01-16",
+  "detail": "Rain-wind/thunderstorm with snowfall"
+},
+{
+  "place": "Gilgit-Baltistan",
+  "alert_type": "Cold Wave & Snow Alert",
+  "alert_date": "2026-01-16",
+  "detail": "Heavy snowfall and extremely cold conditions"
+},
+{
+  "place": "Upper KP",
+  "alert_type": "Cold Wave & Snow Alert",
+  "alert_date": "2026-01-16",
+  "detail": "Heavy snowfall and extremely cold conditions"
+},
+{
+  "place": "AJK",
+  "alert_type": "Cold Wave & Snow Alert",
+  "alert_date": "2026-01-16",
+  "detail": "Heavy snowfall and extremely cold conditions"
+},
+{
+  "place": "Northern Pakistan",
+  "alert_type": "Snowfall/Rainfall/Thunderstorm",
+  "alert_date": "2026-01-16",
+  "detail": "Westerly weather system likely to affect northern Pakistan resulting in heavy snowfall and intermittent rain"
+},
+{
+  "place": "Gilgit-Baltistan",
+  "alert_type": "Cold wave & Snow",
+  "alert_date": "2026-01-14",
+  "detail": "Strong cold wave expected from 14–20 January 2026"
+},
+{
+  "place": "Upper Khyber Pakhtunkhwa",
+  "alert_type": "Cold wave & Snow",
+  "alert_date": "2026-01-14",
+  "detail": "Strong cold wave expected from 14–20 January 2026"
+},
+{
+  "place": "Azad Jammu & Kashmir",
+  "alert_type": "Cold wave & Snow",
+  "alert_date": "2026-01-14",
+  "detail": "Strong cold wave expected from 14–20 January 2026"
+},
+{
+  "place": "Upper Khyber Pakhtunkhwa",
+  "alert_type": "Frost Alert",
+  "alert_date": "2026-01-12",
+  "detail": "Moderate to severe frost conditions likely during night and early morning hours"
+},
+{
+  "place": "Lahore",
+  "alert_type": "Fog Alert",
+  "alert_date": "2026-01-12",
+  "detail": "Dense fog likely to persist over next four days"
+},
+{
+  "place": "Sargodha",
+  "alert_type": "Fog Alert",
+  "alert_date": "2026-01-12",
+  "detail": "Dense fog likely to persist over next four days"
+},
+{
+  "place": "Gujranwala",
+  "alert_type": "Fog Alert",
+  "alert_date": "2026-01-12",
+  "detail": "Dense fog likely to persist over next four days"
+},
+{
+  "place": "Faisalabad",
+  "alert_type": "Fog Alert",
+  "alert_date": "2026-01-12",
+  "detail": "Dense fog likely to persist over next four days"
+},
+{
+  "place": "Lahore",
+  "alert_type": "Fog Alert",
+  "alert_date": "2026-01-09",
+  "detail": "Dense fog likely to persist over next three days"
+},
+{
+  "place": "Sargodha",
+  "alert_type": "Fog Alert",
+  "alert_date": "2026-01-09",
+  "detail": "Dense fog likely to persist over next three days"
+},
+{
+  "place": "Gujranwala",
+  "alert_type": "Fog Alert",
+  "alert_date": "2026-01-09",
+  "detail": "Dense fog likely to persist over next three days"
+},
+{
+  "place": "Faisalabad",
+  "alert_type": "Fog Alert",
+  "alert_date": "2026-01-09",
+  "detail": "Dense fog likely to persist over next three days"
+},
+{
+  "place": "Upper Khyber Pakhtunkhwa",
+  "alert_type": "Frost Alert",
+  "alert_date": "2026-01-08",
+  "detail": "Moderate to severe frost conditions likely during night and early morning"
+},
+{
+  "place": "Islamabad",
+  "alert_type": "Frost Alert",
+  "alert_date": "2026-01-08",
+  "detail": "Moderate to severe frost conditions likely during night and early morning"
+},
+{
+  "place": "Lahore",
+  "alert_type": "Fog Alert",
+  "alert_date": "2026-01-07",
+  "detail": "Dense fog likely to persist over next three days"
+},
+{
+  "place": "Jhang",
+  "alert_type": "Fog Alert",
+  "alert_date": "2026-01-07",
+  "detail": "Dense fog likely to persist over next three days"
+},
+{
+  "place": "Multan",
+  "alert_type": "Fog Alert",
+  "alert_date": "2026-01-07",
+  "detail": "Dense fog likely to persist over next three days"
+},
+{
+  "place": "Khanewal",
+  "alert_type": "Fog Alert",
+  "alert_date": "2026-01-07",
+  "detail": "Dense fog likely to persist over next three days"
+},
+{
+  "place": "Mian Channu",
+  "alert_type": "Fog Alert",
+  "alert_date": "2026-01-07",
+  "detail": "Dense fog likely to persist over next three days"
+},
+{
+  "place": "Northern Pakistan",
+  "alert_type": "Cold Weather",
+  "alert_date": "2026-01-06",
+  "detail": "Prolonged cold spell affecting the region"
+},
+{
+  "place": "Northern Balochistan",
+  "alert_type": "Cold Weather",
+  "alert_date": "2026-01-06",
+  "detail": "Prolonged cold spell affecting the region"
+},
+{
+  "place": "Gilgit-Baltistan (GB)",
+  "alert_type": "Cold Weather",
+  "alert_date": "2026-01-06",
+  "detail": "Very cold conditions expected in high-altitude areas"
+},
+{
+  "place": "Khyber Pakhtunkhwa (KP)",
+  "alert_type": "Cold Weather",
+  "alert_date": "2026-01-06",
+  "detail": "Very cold conditions expected in high-altitude areas"
+},
+{
+  "place": "Azad Jammu & Kashmir (AJ&K)",
+  "alert_type": "Cold Weather",
+  "alert_date": "2026-01-06",
+  "detail": "Very cold conditions expected in high-altitude areas"
+},
+{
+  "place": "Most parts of Pakistan",
+  "alert_type": "Weather Update",
+  "alert_date": "2026-01-05",
+  "detail": "Continental air prevailing resulting in cold and dry conditions"
+},
+{
+  "place": "Lahore",
+  "alert_type": "Fog Alert",
+  "alert_date": "2026-01-05",
+  "detail": "Dense fog likely to persist over next three days"
+},
+{
+  "place": "Jhang",
+  "alert_type": "Fog Alert",
+  "alert_date": "2026-01-05",
+  "detail": "Dense fog likely to persist over next three days"
+},
+{
+  "place": "Multan",
+  "alert_type": "Fog Alert",
+  "alert_date": "2026-01-05",
+  "detail": "Dense fog likely to persist over next three days"
+},
+{
+  "place": "Khanewal",
+  "alert_type": "Fog Alert",
+  "alert_date": "2026-01-05",
+  "detail": "Dense fog likely to persist over next three days"
+},
+{
+  "place": "Mian Channu",
+  "alert_type": "Fog Alert",
+  "alert_date": "2026-01-05",
+  "detail": "Dense fog likely to persist over next three days"
+},
+{
+  "place": "Gilgit-Baltistan",
+  "alert_type": "Snowfall and Cold Alert",
+  "alert_date": "2026-01-04",
+  "detail": "Heavy snowfall and extremely cold conditions"
+},
+{
+  "place": "Khyber Pakhtunkhwa",
+  "alert_type": "Snowfall and Cold Alert",
+  "alert_date": "2026-01-04",
+  "detail": "Heavy snowfall and extremely cold conditions in upper parts"
+},
+{
+  "place": "Azad Jammu & Kashmir",
+  "alert_type": "Snowfall and Cold Alert",
+  "alert_date": "2026-01-04",
+  "detail": "Heavy snowfall and extremely cold conditions"
+},
+{
+  "place": "Lahore",
+  "alert_type": "Fog Alert",
+  "alert_date": "2026-01-02",
+  "detail": "Dense fog likely to persist over next four days"
+},
+{
+  "place": "Sargodha",
+  "alert_type": "Fog Alert",
+  "alert_date": "2026-01-02",
+  "detail": "Dense fog likely to persist over next four days"
+},
+{
+  "place": "Gujranwala",
+  "alert_type": "Fog Alert",
+  "alert_date": "2026-01-02",
+  "detail": "Dense fog likely to persist over next four days"
+},
+{
+  "place": "Faisalabad",
+  "alert_type": "Fog Alert",
+  "alert_date": "2026-01-02",
+  "detail": "Dense fog likely to persist over next four days"
+},
+
+  {
+    "place": "Murree",
+    "alert_type": "Cold / Fog / Light Snow",
+    "date": "2026-01-31",
+    "detail": "Cold and dry weather with night and morning fog. Cloudy conditions with isolated rain and light snowfall expected."
+  },
+  {
+    "place": "Murree",
+    "alert_type": "Cold / Fog / Light Snow",
+    "date": "2026-02-01",
+    "detail": "Cold and dry weather with night and morning fog. Cloudy conditions with isolated rain and light snowfall expected."
+  },
+  {
+    "place": "Murree",
+    "alert_type": "Cold / Fog / Light Snow",
+    "date": "2026-02-02",
+    "detail": "Cold and dry weather with night and morning fog. Cloudy conditions with isolated rain and light snowfall expected."
+  },
+  {
+    "place": "Murree",
+    "alert_type": "Cold / Fog / Light Snow",
+    "date": "2026-02-03",
+    "detail": "Cold and dry weather with night and morning fog. Cloudy conditions with isolated rain and light snowfall expected."
+  },
+
+  {
+    "place": "Galiyat",
+    "alert_type": "Cold / Cloudy / Light Snow",
+    "date": "2026-01-31",
+    "detail": "Cold conditions with cloudy weather and chances of isolated rain and light snowfall."
+  },
+  {
+    "place": "Galiyat",
+    "alert_type": "Cold / Cloudy / Light Snow",
+    "date": "2026-02-01",
+    "detail": "Cold conditions with cloudy weather and chances of isolated rain and light snowfall."
+  },
+  {
+    "place": "Galiyat",
+    "alert_type": "Cold / Cloudy / Light Snow",
+    "date": "2026-02-02",
+    "detail": "Cold conditions with cloudy weather and chances of isolated rain and light snowfall."
+  },
+  {
+    "place": "Galiyat",
+    "alert_type": "Cold / Cloudy / Light Snow",
+    "date": "2026-02-03",
+    "detail": "Cold conditions with cloudy weather and chances of isolated rain and light snowfall."
+  },
+
+  {
+    "place": "Quetta",
+    "alert_type": "Cold / Rain-Snow",
+    "date": "2026-01-30",
+    "detail": "Cold and dry weather with cloudy conditions. Isolated rain and snowfall expected due to westerly disturbance."
+  },
+  {
+    "place": "Quetta",
+    "alert_type": "Cold / Rain-Snow",
+    "date": "2026-01-31",
+    "detail": "Cold and dry weather with cloudy conditions. Isolated rain and snowfall expected due to westerly disturbance."
+  },
+  {
+    "place": "Quetta",
+    "alert_type": "Cold / Rain-Snow",
+    "date": "2026-02-01",
+    "detail": "Cold and dry weather with cloudy conditions. Isolated rain and snowfall expected due to westerly disturbance."
+  },
+
+  {
+    "place": "Zhob",
+    "alert_type": "Cold / Rain-Snow",
+    "date": "2026-01-30",
+    "detail": "Cold weather with cloudy spells and chances of isolated rain and snowfall."
+  },
+  {
+    "place": "Zhob",
+    "alert_type": "Cold / Rain-Snow",
+    "date": "2026-01-31",
+    "detail": "Cold weather with cloudy spells and chances of isolated rain and snowfall."
+  },
+  {
+    "place": "Zhob",
+    "alert_type": "Cold / Rain-Snow",
+    "date": "2026-02-01",
+    "detail": "Cold weather with cloudy spells and chances of isolated rain and snowfall."
+  },
+
+  {
+    "place": "Sukkur",
+    "alert_type": "Cold / Fog",
+    "date": "2026-01-31",
+    "detail": "Cold and dry weather with night and early morning fog, especially in upper Sindh."
+  },
+  {
+    "place": "Larkana",
+    "alert_type": "Cold / Fog",
+    "date": "2026-01-31",
+    "detail": "Cold and dry weather with reduced visibility during night and early morning due to fog."
+  },
+
+  {
+    "place": "Chitral",
+    "alert_type": "Cold / Rain-Snow",
+    "date": "2026-01-30",
+    "detail": "Cold weather with cloudy spells and isolated rain and snowfall under westerly influence."
+  },
+  {
+    "place": "Chitral",
+    "alert_type": "Cold / Rain-Snow",
+    "date": "2026-02-01",
+    "detail": "Cold weather with cloudy spells and isolated rain and snowfall under westerly influence."
+  },
+  {
+    "place": "Chitral",
+    "alert_type": "Cold / Rain-Snow",
+    "date": "2026-02-03",
+    "detail": "Cold weather with cloudy spells and isolated rain and snowfall under westerly influence."
+  },
+
+  {
+    "place": "Skardu",
+    "alert_type": "Severe Cold / Snowfall",
+    "date": "2026-01-30",
+    "detail": "Very cold and cloudy weather with intermittent snowfall over higher elevations."
+  },
+  {
+    "place": "Skardu",
+    "alert_type": "Severe Cold / Snowfall",
+    "date": "2026-02-01",
+    "detail": "Very cold and cloudy weather with intermittent snowfall over higher elevations."
+  },
+  {
+    "place": "Skardu",
+    "alert_type": "Severe Cold / Snowfall",
+    "date": "2026-02-03",
+    "detail": "Very cold and cloudy weather with intermittent snowfall over higher elevations."
+  },
+
+  {
+    "place": "Muzaffarabad",
+    "alert_type": "Cold / Rain-Snow",
+    "date": "2026-01-30",
+    "detail": "Cold and cloudy weather with isolated rain in lower areas and snowfall in upper regions."
+  },
+  {
+    "place": "Muzaffarabad",
+    "alert_type": "Cold / Rain-Snow",
+    "date": "2026-02-01",
+    "detail": "Cold and cloudy weather with isolated rain in lower areas and snowfall in upper regions."
+  },
+  {
+    "place": "Muzaffarabad",
+    "alert_type": "Cold / Rain-Snow",
+    "date": "2026-02-03",
+    "detail": "Cold and cloudy weather with isolated rain in lower areas and snowfall in upper regions."
+  }
+
+
+
+
+
+]
+  
+
+
+
+
+
+
+

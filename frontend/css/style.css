@@ -1,0 +1,278 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* LOGIN */
+.login-body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #e6f2ff;
+}
+
+.login-box {
+    background: white;
+    padding: 40px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.login-box button {
+    margin-top: 20px;
+    padding: 10px 25px;
+    background: #007bff;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+/* LAYOUT */
+/* .layout {
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+} */
+ .layout {
+display: flex;
+/* height: 100vh; <-- remove this */
+/* overflow: hidden; <-- remove this */
+min-height: 100vh; /* optional: ensures full viewport minimum */
+}
+
+
+
+
+.sidebar {
+    width: 300px;
+    position: sticky;       /* Make sidebar sticky */
+    top: 0;                 /* Stick to top when scrolling */
+    height: 100vh;          /* Full viewport height */
+    background: #0056b3;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    transition: width 0.3s ease;
+
+    /* Sidebar shadow (right side) */
+    box-shadow: 2px 0 8px rgba(0, 0, 0, 0.25);
+
+    /* Scroll inside sidebar if content overflows */
+    overflow-y: auto;
+}
+
+
+
+/* SIDEBAR HEADER (BURGER + PDAHS) */
+.sidebar-header {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.sidebar-header .burger {
+    cursor: pointer;
+    margin-right: 14px;
+    /* font-size: 30px; */
+}
+
+/* PDAHS text fine alignment */
+.sidebar-title {
+    margin-top: 2px;
+    font-size: 26px;
+    margin-left: 50px;
+    /* visual centering */
+}
+
+/* SIDEBAR MENU */
+.sidebar ul {
+    list-style: none;
+    padding: 20px;
+    flex: 1;
+}
+
+.sidebar li {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: background 0.2s ease;
+}
+
+.sidebar li:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.sidebar li.active {
+    background: pink;
+    color: black;
+}
+
+.sidebar i {
+    width: 20px;
+    min-width: 20px;
+}
+
+/* COLLAPSED SIDEBAR */
+.sidebar.collapsed {
+    width: 70px;
+}
+
+.sidebar.collapsed .text,
+.sidebar.collapsed .sidebar-title {
+    display: none;
+}
+
+.sidebar.collapsed .sidebar-header {
+    justify-content: center;
+}
+
+/* RIGHT AREA */
+/* .right-area {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+} */
+.right-area {
+flex: 1;
+display: flex;
+flex-direction: column;
+min-height: 100vh;
+}
+
+
+
+
+
+/* Make sidebar-bottom stick to the bottom */
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+.sidebar-bottom {
+    margin-top: 350px; /* Push it to the bottom */
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar-bottom .logout-btn {
+    background-color: #e53935; /* Red */
+    color: white;
+    cursor: pointer;
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-radius: 6px 6px 6px 6px; /* Rounded only on right side */
+    transition: background 0.2s;
+}
+
+.sidebar-bottom .logout-btn:hover {
+    background-color: #d32f2f;
+}
+
+.sidebar-bottom .logout-btn i {
+    stroke: white; /* Lucide icon color */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* NAVBAR */
+.navbar {
+    height: 70px;
+    background: #b3e0ff;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    /* Navbar shadow (bottom) */
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.nav-title {
+    flex: 1;
+    text-align: center;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+/* LOGOUT BUTTON */
+.logout-btn {
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    font-size: 14px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.logout-btn:hover {
+    background: #b02a37;
+}
+
+/* CONTENT */ 
+/* .content {
+    flex: 1;
+    padding: 30px;
+    overflow-y: auto;
+} */
+
+.content {
+flex: 1 0 auto;
+padding: 30px;
+/* overflow-y: auto; <-- remove this */
+}
+
+/* FOOTER */
+.footer {
+    background: #b3e0ff;
+    text-align: center;
+    padding: 15px;
+}
+
+
+
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    .nav-title {
+        display: none;
+    }
+
+    .sidebar {
+        position: fixed;
+        left: 0;
+        top: 0;
+        z-index: 1000;
+    }
+
+    .right-area {
+        margin-left: 70px;
+    }
+}

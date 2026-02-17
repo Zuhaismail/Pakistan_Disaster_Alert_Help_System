@@ -1,0 +1,74 @@
+<!-- First row: heading + search -->
+<div class="weather-first-row">
+    <h2 class="weather-heading">Pakistan Weather Condition</h2>
+    <div class="weather-search-container">
+        <input type="text" id="searchInput" placeholder="Enter City or Province...">
+        <button id="searchBtn">Search</button>
+        <button id="locationBtn">📍 Use My Location</button>
+    </div>
+</div>
+
+<!-- Some gap before second row -->
+<div style="height: 30px;"></div>
+
+<!-- Second row: weather card + graph -->
+<div class="weather-second-row">
+
+    <!-- Weather Card -->
+    <div class="weather-card">
+        <h3 id="cardCity">Karachi</h3>
+        <img id="cardIcon" src="https://openweathermap.org/img/wn/01d@2x.png" alt="Weather Icon">
+        <p id="cardDate">Jan 25, 2026</p>
+        <p id="cardTemp">15.1°C</p>
+        <p id="cardCondition">Condition: Clouds</p>
+        <p id="cardWind">Wind: 3.6 m/s</p>
+        <p id="cardHumidity">Humidity: 20%</p>
+    </div>
+
+    <!-- Graph Card -->
+    <div class="weather-graph-card">
+        <canvas id="weatherChart" height="200"></canvas>
+    </div>
+
+</div>
+
+<!-- Hourly Forecast Row -->
+<div class="hourly-forecast-row">
+    <h2>Hourly Forecast - Next 24 Hours</h2>
+    <div class="table-card">
+        <table id="hourlyTable">
+            <thead>
+                <tr>
+                    <th>Time</th>
+                    <th>Temp (°C)</th>
+                    <th>Condition</th>
+                    <th>Humidity</th>
+                    <th>Wind (m/s)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- JS will populate this -->
+            </tbody>
+        </table>
+    </div>
+</div>
+
+
+<!-- Fourth Row: 5-Day Forecast + Today -->
+<div class="forecast-row">
+<h2>Weather Forecast</h2>
+<div class="forecast-cards-container" id="forecastCardsContainer">
+<!-- JS will populate 6 cards: today + 5-day forecast -->
+</div>
+</div>
+
+
+<!-- Fourth Row: Forecast Detail Table -->
+<div class="weather-fourth-row">
+<div id="forecastDetailContainer"></div>
+</div>
+
+
+<!-- <div class="footer" width="1200px">
+    Developed By Zuha, Quntara, Rahima
+</div> -->

@@ -1,0 +1,183 @@
+/* RESET */
+* {
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* PAGE BACKGROUND */
+body {
+    margin: 0;
+    height: 100vh;
+    background: #ffffff;   /* ✅ WHITE BG */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* CONTAINER */
+.auth-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+/* CARD */
+.auth-card {
+    background: #0a5fb4;
+    width: 420px;
+    padding: 40px;
+    border-radius: 18px;
+    box-shadow: 0 30px 70px rgba(10, 95, 180, 0.45);
+    color: white;
+    transition: all 0.35s ease;   /* 🔥 added */
+}
+
+.auth-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 45px 90px rgba(10, 95, 180, 0.6);
+}
+.auth-logo-link {
+    display: inline-block;
+}
+
+.auth-logo-link img {
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.auth-logo-link img:hover {
+    transform: scale(1.08);
+}
+
+
+/* HEADER */
+.auth-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.auth-header img {
+    width: 65px;
+    margin-bottom: 10px;
+}
+
+.auth-header h2 {
+    margin: 8px 0;
+    color: #ffffff;
+}
+
+.auth-header p {
+    font-size: 14px;
+    color: #dbe9ff;
+}
+
+/* INPUTS */
+.input-group {
+    margin-bottom: 18px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #eaf4ff;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 13px 14px;
+    border-radius: 8px;
+    border: none;
+    font-size: 14px;
+}
+
+.input-group input:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.45);
+}
+
+/* BUTTON */
+.auth-btn {
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+    border: none;
+    background: #f5da2c;     /* ✅ yellow */
+    color: #ffffff;          /* ✅ white text */
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.auth-btn:hover {
+    background: #f5df5e;   /* lighter yellow on hover */
+    /* box-shadow: 0 15px 35px rgba(238, 214, 57, 0.75); */
+    transform: translateY(-2px);
+}
+
+
+/* SWITCH */
+.auth-switch {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 14px;
+    color: #dbe9ff;
+}
+
+.auth-switch a {
+    color: #ffffff;
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+/* ===========================
+   SIGNUP CARD SIZE ADJUSTMENT
+=========================== */
+
+.signup-card {
+    padding: 15px 25px;
+}
+
+.signup-card .auth-header {
+    margin-bottom: 20px;
+}
+
+.signup-card .input-group {
+    margin-bottom: 14px;
+}
+
+.signup-card .input-group input {
+    padding: 11px 14px;
+}
+
+.signup-card .auth-btn {
+    padding: 13px;
+}
+
+.signup-card .auth-switch {
+    margin-top: 14px;
+}
+
+/* ===========================
+   SMALL FOOTER FOR LOGIN PAGE
+=========================== */
+
+.login-footer {
+    /* background: #181c28; */
+    color: #181c28;
+    text-align: center;
+    padding: 8px 0;
+    font-size: 13px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+/* RESPONSIVE */
+@media (max-width: 480px) {
+    .auth-card {
+        width: 90%;
+        padding: 30px;
+    }
+}

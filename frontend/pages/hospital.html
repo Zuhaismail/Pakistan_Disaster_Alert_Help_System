@@ -1,0 +1,43 @@
+<!-- ================= FIRST ROW: HEADING + SEARCH ================= -->
+<div class="hospital-first-row">
+    <h2 class="hospital-heading">Nearby Hospitals</h2>
+
+    <div class="hospital-search-container">
+        <!-- IMPORTANT: id must match JS -->
+        <input
+            type="text"
+            id="locationInput"
+            placeholder="Enter area or city (e.g. Clifton, Karachi)"
+        >
+
+        <button id="searchBtn" onclick="searchByLocation()">Search</button>
+        <button id="locationBtn" onclick="useMyLocation()">📍 Use My Location</button>
+    </div>
+</div>
+
+<!-- Spacing (same as weather page) -->
+<div style="height: 30px;"></div>
+
+<!-- ================= SECOND ROW: INFO CARD + MAP ================= -->
+<!-- Second row: Map + Info Card -->
+<div class="hospital-second-row">
+
+    <!-- MAP CARD (IMPORTANT) -->
+    <div class="map-card">
+        <div id="map"></div>
+    </div>
+
+    <!-- INFO CARD -->
+
+
+</div>
+
+
+<!-- ================= THIRD ROW: HOSPITAL LIST ================= -->
+<div class="hospital-list-row" >
+    <h2>Available Hospitals</h2>
+
+    <div id="hospitalList" class="hospital-card-container">
+        <!-- JS will inject hospital cards here -->
+    </div>
+</div>

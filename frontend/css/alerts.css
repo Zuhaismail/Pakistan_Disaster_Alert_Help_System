@@ -1,0 +1,237 @@
+/* Container for first row */
+.alerts-first-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 10px 0;
+    gap: 15px;
+}
+
+/* Heading */
+.alerts-heading {
+    flex: 1;
+    font-size: 2.2rem; /* increased size */
+    font-weight: 700;
+    margin: 0;
+    color: #1e70cd; /* softer Blue */
+    min-width: 200px;
+}
+
+/* Search container inline */
+.alerts-search-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+/* Input field */
+.alerts-search-container input[type="text"] {
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 2px solid #7BDCB5; /* light Seagreen border */
+    outline: none;
+    font-size: 1rem;
+    min-width: 200px;
+    transition: 0.3s;
+}
+
+/* Input focus effect */
+.alerts-search-container input[type="text"]:focus {
+    border-color: #7BDCB5; /* Seagreen glow */
+    box-shadow: 0 0 8px rgba(123, 220, 181, 0.5);
+}
+
+/* Buttons */
+.alerts-search-container button {
+    padding: 8px 16px;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Search button - Seagreen */
+#alertsSearchBtn {
+    background-color: #7BDCB5;
+    border-color: #7BDCB5;
+}
+
+#alertsSearchBtn:hover,
+#alertsSearchBtn:focus {
+    box-shadow: 0 0 10px rgba(123, 220, 181, 0.7);
+    outline: none;
+}
+
+/* Location button - Orange */
+#alertsLocationBtn {
+    background-color: #F2994A;
+    border-color: #F2994A;
+}
+
+#alertsLocationBtn:hover,
+#alertsLocationBtn:focus {
+    box-shadow: 0 0 10px rgba(242, 153, 74, 0.7);
+    outline: none;
+}
+
+
+
+
+
+
+
+
+
+/* SECOND ROW */
+.second-row {
+    width: 100%;
+    padding: 16px;
+}
+
+/* MAP CARD */
+.map-card {
+    width: 100%;
+    height: 575px;        /* adjust if you want */
+    background: #ffffff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 0 18px rgba(107, 184, 243, 0.541);
+}
+
+/* MAP ITSELF */
+#pakistanMap {
+    width: 100%;
+    height: 100%;
+}
+
+
+
+/* THIRD ROW */
+.third-row {
+    width: 100%;
+    padding: 16px;
+}
+
+/* TABS CONTAINER */
+.alert-tabs {
+    display: flex;
+    width: 100%;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+    margin-top: -15px;
+}
+
+/* INDIVIDUAL TAB */
+.alert-tab {
+    flex: 1;
+    height: 50px;
+    background: #1b7ed5; /* blue */
+    color: rgb(239, 239, 63);
+    font-size: 24px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background 0.25s ease, transform 0.15s ease;
+}
+
+/* ACTIVE TAB */
+.alert-tab.active {
+    background: #408fea;
+    color: rgb(255, 33, 33);
+}
+
+/* HOVER EFFECT */
+.alert-tab:hover {
+    background: #1667b9;
+    transform: translateY(-1px);
+}
+
+
+
+/* FOURTH ROW */
+.fourth-row {
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+/* CONTAINER */
+.alerts-container {
+    width: 100%;
+    max-width: 900px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* ALERT CARD */
+.alert-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: #ffd1dc; /* pink */
+    padding: 20px 24px;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    cursor: pointer;
+}
+
+/* HOVER EFFECT */
+.alert-card:hover {
+    transform: translateY(-4px);
+    box-shadow:
+        0 12px 28px rgba(0, 0, 0, 0.2),
+        0 0 18px rgba(233, 30, 99, 0.6);
+}
+
+/* EMOJI ICON */
+.alert-icon {
+    font-size: 48px;
+    width: 60px;
+    text-align: center;
+}
+
+/* ALERT TEXT */
+.alert-info {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.alert-title {
+    font-size: 22px;
+    font-weight: 750;
+    color: #880e4f;
+}
+
+.alert-date {
+    font-size: 14px;
+    font-weight: 600;
+    color: #4a148c;
+}
+
+.alert-detail {
+    font-size: 15px;
+    color: #3e2723;
+}
+
+/* DISTRICT ALERT CARD (PURPLE) */
+.district-alert {
+    background: #E8DAEF; /* purple */
+}
+
+.district-alert:hover {
+    box-shadow:
+        0 12px 28px rgba(0, 0, 0, 0.2),
+        0 0 18px rgba(156, 39, 176, 0.6);
+}

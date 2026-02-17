@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>PDAHS | Dashboard</title>
+
+    <!-- MAIN STYLES -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/weather.css">
+    <link rel="stylesheet" href="css/hospital.css">
+    <link rel="stylesheet" href="css/rescue.css">
+    <link rel="stylesheet" href="css/alerts.css">
+
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+
+    <!-- ICONS -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <div class="layout">
+
+        <!-- SIDEBAR -->
+        <div id="sidebar"></div>
+
+        <!-- RIGHT AREA -->
+        <div class="right-area">
+
+            <!-- NAVBAR -->
+            <div id="navbar"></div>
+
+            <!-- 🔥 MAIN CONTENT (THIS WAS MISSING) -->
+            <main class="content" id="content"></main>
+
+            <!-- FOOTER -->
+            <div id="footer"></div>
+
+
+        </div>
+    </div>
+
+    <!-- APP SCRIPT -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script src="js/weather.js"></script>
+    <script src="js/hospitals.js"></script>
+    <script src="js/alerts.js"></script>
+    <script src="js/app.js"></script>
+
+    <script>
+        window.onload = () => {
+            loadComponent("components/navbar.html", "navbar");
+            loadComponent("components/sidebar.html", "sidebar");
+            loadComponent("components/footer.html", "footer");
+
+            // 🔥 DEFAULT PAGE AFTER LOGIN
+            setTimeout(() => {
+                const firstItem = document.querySelector(".sidebar ul li");
+                if (firstItem) {
+                    loadPage("weather", firstItem);
+                }
+            }, 200);
+        };
+    </script>
+
+</body>
+
+
+</html>

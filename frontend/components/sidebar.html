@@ -1,0 +1,42 @@
+<div class="sidebar" id="sidebarContainer">
+
+    <!-- SIDEBAR HEADER -->
+    <div class="sidebar-header">
+        <i data-lucide="menu" class="burger" onclick="toggleSidebar()"></i>
+        <span class="sidebar-title">PDAHS</span>
+    </div>
+
+    <ul>
+        <li class="active" onclick="loadPage('weather', this)">
+            <i data-lucide="cloud-sun"></i>
+            <span class="text">Weather</span>
+        </li>
+
+        <li onclick="loadPage('alerts', this)">
+            <i data-lucide="alert-triangle"></i>
+            <span class="text">Alerts</span>
+        </li>
+
+        <li onclick="loadPage('rescue', this)">
+            <i data-lucide="life-buoy"></i>
+            <span class="text">Rescue</span>
+        </li>
+
+        <li onclick="loadPage('hospital', this)">
+            <i data-lucide="hospital"></i>
+            <span class="text">Hospital Finder</span>
+        </li>
+    </ul>
+<ul class="sidebar-bottom">
+    <li class="logout-btn" onclick="logout()">
+        <i data-lucide="log-out"></i>
+        <span class="text">Logout</span>
+    </li>
+</ul>
+
+</div>
+
+
+
+
+
